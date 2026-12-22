@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Update direct dependencies and refresh the library and example lockfiles. The `native-tls-vendored` feature now builds OpenSSL 4.1 instead of OpenSSL 3.6.
+
 ## [0.14.4] - 2026-11-24
 
 ### Changed

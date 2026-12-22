@@ -165,8 +165,7 @@ impl crate::R3Client {
         let file_name = file_upload
             .file_path
             .file_name()
-            .map(|val| val.to_string_lossy().to_string())
-            .unwrap_or_default();
+            .map_or_else(String::new, |val| val.to_string_lossy().to_string());
 
         let file = tokio::fs::File::open(&file_upload.file_name).await?;
 
